@@ -1,0 +1,204 @@
+/* --- CSS Variables for Theming --- */
+:root {
+  /* Light Theme (Default) */
+  --bg-primary: #ffffff;
+  --bg-secondary: #e9e6e6;
+  --text-primary: #333;
+  --text-secondary: #110e0e;
+  --header-shadow: rgba(0, 0, 0, 0.1);
+  --accent-orange: #e79106;
+  --accent-red: #e74c3c;
+  --hamburger-color: #333;
+
+  /* Premium Yellow Colors */
+  --yellow-primary: #FFD700;
+  --yellow-secondary: #FFC107;
+  --yellow-accent: #FFAB00;
+  --yellow-glow: rgba(255, 215, 0, 0.3);
+
+  /* YELLOW TEXT Highlight Colors */
+  --active-yellow-text: #FFD700;
+  --active-text-shadow: rgba(255, 215, 0, 0.3);
+}
+
+body.dark-mode {
+  /* Dark Theme */
+  --bg-primary: #0c0a0a;
+  --bg-secondary: #1e1e1e;
+  --text-primary: #f8f6f6;
+  --text-secondary: #ffffff;
+  --accent-orange: #e79106;
+  --header-shadow: rgba(255, 255, 255, 0.08);
+  --hamburger-color: #e0e0e0;
+
+  /* Premium Yellow Colors for Dark Mode */
+  --yellow-primary: #FFD700;
+  --yellow-secondary: #FFC107;
+  --yellow-accent: #FFAB00;
+  --yellow-glow: rgba(255, 215, 0, 0.5);
+
+  /* YELLOW TEXT Highlight Colors for Dark Mode */
+  --active-yellow-text: #FFD700;
+  --active-text-shadow: rgba(255, 215, 0, 0.5);
+}
+
+body {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* --- Floating Action Buttons --- */
+.settings-button,
+.scroll-to-top {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+  z-index: 500;
+  cursor: pointer;
+}
+
+.settings-button:hover,
+.scroll-to-top:hover {
+  transform: scale(1.1);
+}
+
+.settings-button {
+  background-color: var(--accent-orange);
+  top: 150px;
+  right: 0;
+  border-radius: 50% 0 0 50%;
+  padding-right: 10px;
+}
+
+.scroll-to-top {
+  background-color: var(--accent-red);
+  bottom: 30px;
+  right: 30px;
+  border-radius: 50%;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+body.dark-mode .settings-button {
+  background-color: #f39c12 !important;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.pill-heading {
+  display: inline-block;
+  padding: 6px 18px;
+  background-color: #e7f3ff;
+  color: #007bff;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: var(--accent-orange);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background-color: #d38105;
+}
+
+body.dark-mode .pill-heading {
+  background-color: #253443;
+  color: #00aeff;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-height: 800px;
+  overflow: hidden;
+}
+
+.hero .slideshow-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero .slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero .slide-active {
+  opacity: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0.5)
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+  width: 90%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-data {
+  position: relative;
+  top: 50%;
+  left: 16%;
+}
