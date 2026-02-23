@@ -804,11 +804,11 @@ body.dark-mode .amenities-section {
 
 @media (max-width: 768px) {
   .project-main-title {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
   
   .project-title-premium {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
   
   .project-section-premium {
@@ -816,7 +816,7 @@ body.dark-mode .amenities-section {
   }
   
   .project-content-premium {
-    padding: 30px 20px;
+    padding: 25px 20px;
   }
   
   .project-features-grid {
@@ -824,13 +824,21 @@ body.dark-mode .amenities-section {
   }
   
   .feature-item-projects {
-    padding: 15px;
+    padding: 12px;
   }
   
   .feature-icon-projects {
-    width: 45px;
-    height: 45px;
+    width: 40px;
+    height: 40px;
     font-size: 1.1rem;
+  }
+
+  .feature-label {
+    font-size: 0.75rem;
+  }
+
+  .feature-value {
+    font-size: 0.9rem;
   }
   
   .slide-nav-premium {
@@ -871,17 +879,42 @@ body.dark-mode .amenities-section {
   }
   
   .amenities-section {
-    padding: 20px;
+    padding: 20px 15px;
+  }
+
+  .amenities-grid {
+    gap: 10px;
+  }
+
+  .amenity-item {
+    font-size: 0.85rem;
+  }
+
+  .description-text {
+    font-size: 0.95rem;
+  }
+
+  .project-location-link {
+    padding: 10px 18px;
+    font-size: 0.85rem;
+  }
+
+  .slideshow-wrapper {
+    aspect-ratio: 16 / 10;
   }
 }
 
 @media (max-width: 480px) {
   .project-main-title {
-    font-size: 2rem;
+    font-size: 1.6rem;
   }
   
   .project-title-premium {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
+  }
+
+  .project-subtitle {
+    font-size: 0.95rem;
   }
   
   .cursor-glow-projects {
@@ -891,14 +924,55 @@ body.dark-mode .amenities-section {
   .floating-particles-projects {
     display: none;
   }
+
+  .project-section-premium {
+    padding: 50px 15px;
+  }
+
+  .project-header-premium {
+    margin-bottom: 30px;
+  }
+
+  .pill-premium-projects {
+    font-size: 0.8rem;
+    padding: 6px 14px;
+  }
+
+  .project-content-premium {
+    padding: 20px 15px;
+  }
+
+  .project-features-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .feature-item-projects {
+    padding: 12px;
+  }
+
+  .feature-icon-projects {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+
+  .feature-label {
+    font-size: 0.7rem;
+  }
+
+  .feature-value {
+    font-size: 0.85rem;
+  }
   
   .project-location-link {
-    padding: 10px 20px;
-    font-size: 0.9rem;
+    padding: 8px 16px;
+    font-size: 0.8rem;
   }
   
   .slide-dots-premium {
     gap: 8px;
+    bottom: 15px;
   }
   
   .dot-premium {
@@ -908,6 +982,76 @@ body.dark-mode .amenities-section {
   
   .dot-premium.active {
     width: 30px;
+  }
+
+  .slide-nav-premium {
+    width: 40px;
+    height: 40px;
+    font-size: 0.9rem;
+  }
+
+  .slide-nav-premium.prev {
+    left: 10px;
+  }
+
+  .slide-nav-premium.next {
+    right: 10px;
+  }
+
+  .slide-counter {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    top: 15px;
+    right: 15px;
+  }
+
+  .current-slide {
+    font-size: 1rem;
+  }
+
+  .completion-badge {
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    top: 15px;
+    left: 15px;
+  }
+
+  .description-text {
+    font-size: 0.9rem;
+  }
+
+  .amenities-section {
+    padding: 15px;
+    margin-top: 15px;
+  }
+
+  .amenities-title {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .amenity-item {
+    font-size: 0.8rem;
+  }
+
+  .read-more-btn-premium,
+  .download-btn-premium {
+    padding: 12px 24px;
+    font-size: 0.85rem;
+  }
+
+  .btn-icon,
+  .btn-icon-left {
+    font-size: 0.9rem;
+  }
+
+  .slideshow-wrapper {
+    aspect-ratio: 16 / 11;
   }
 }
 

@@ -826,6 +826,8 @@
 
 .accordion-content-premium {
   overflow: hidden;
+  max-height: 0;
+  padding: 0 30px;
   transition: max-height 0.4s ease-out, padding 0.4s ease-out;
   background: rgba(243, 156, 18, 0.02);
 }
@@ -1334,28 +1336,52 @@ body.dark-mode .team-member-card-premium:hover {
 }
 
 @media (max-width: 768px) {
+  .about-hero-premium {
+    min-height: 400px;
+    height: 50vh;
+  }
+
   .hero-title-about {
-    font-size: 2.8rem;
+    font-size: 2.2rem;
   }
   
   .hero-subtitle-about {
-    font-size: 1.1rem;
+    font-size: 1rem;
+    padding: 0 15px;
   }
   
   .section-heading-premium-about {
-    font-size: 2rem;
+    font-size: 1.8rem;
+    text-align: center;
   }
   
   .about-content-premium {
-    padding: 80px 20px;
+    padding: 60px 15px;
+  }
+
+  .about-content-premium .container {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .intro-paragraph {
+    text-align: left;
+    padding: 0;
+    margin-bottom: 1.2rem;
+  }
+
+  .intro-text {
+    padding: 0;
   }
   
   .mission-statement-premium {
-    padding: 40px 30px;
+    padding: 35px 20px;
+    margin: 60px 15px;
   }
   
   .mission-quote {
-    font-size: 1.1rem;
+    font-size: 1rem;
+    text-align: center;
   }
   
   .quick-stats {
@@ -1364,9 +1390,9 @@ body.dark-mode .team-member-card-premium:hover {
   }
   
   .accordion-header-content {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
   }
   
   .accordion-number {
@@ -1374,18 +1400,48 @@ body.dark-mode .team-member-card-premium:hover {
     height: 35px;
     font-size: 0.9rem;
   }
+
+  .accordion-header-premium {
+    padding: 18px 15px;
+    font-size: 0.95rem;
+    text-align: left;
+  }
+
+  .accordion-title {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+
+  .accordion-content-premium {
+    padding: 0 15px !important;
+  }
+
+  .accordion-description {
+    text-align: left;
+    padding: 0;
+  }
+
+  .accordion-list {
+    padding-left: 0;
+  }
+
+  .accordion-list li {
+    text-align: left;
+  }
   
   .stats-section-premium {
-    padding: 50px 30px;
+    padding: 50px 20px;
+    margin: 60px 15px;
   }
   
   .stat-number {
-    font-size: 2.8rem;
+    font-size: 2.5rem;
   }
   
   .team-grid-premium {
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    padding: 0;
   }
   
   .floating-badge-about {
@@ -1397,15 +1453,110 @@ body.dark-mode .team-member-card-premium:hover {
   .badge-year {
     font-size: 2rem;
   }
+
+  .intro-grid-premium {
+    gap: 40px;
+    margin-bottom: 60px;
+    padding: 0;
+  }
+
+  .image-wrapper-about {
+    max-height: 350px;
+    margin: 0 auto;
+  }
+
+  .image-wrapper-about img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .approach-section-premium {
+    margin: 60px 0;
+    padding: 0;
+  }
+
+  .what-we-do-premium {
+    margin: 60px 0;
+    padding: 0;
+  }
+
+  .section-header-center-about {
+    margin-bottom: 40px;
+    padding: 0 15px;
+  }
+
+  .section-subtitle-about {
+    padding: 0 15px;
+  }
+
+  .approach-cards-premium {
+    padding: 0;
+  }
+
+  .card-premium {
+    margin: 0;
+  }
+
+  .card-premium h3 {
+    text-align: center;
+  }
+
+  .card-premium p {
+    text-align: center;
+  }
 }
 
 @media (max-width: 480px) {
+  .about-hero-premium {
+    min-height: 350px;
+    height: 45vh;
+  }
+
   .hero-title-about {
-    font-size: 2.2rem;
+    font-size: 1.75rem;
+  }
+
+  .hero-subtitle-about {
+    font-size: 0.95rem;
+    padding: 0 20px;
+  }
+
+  .hero-badge-about {
+    padding: 6px 14px;
+    font-size: 0.75rem;
   }
   
   .section-heading-premium-about {
-    font-size: 1.75rem;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .section-subtitle-about {
+    font-size: 0.95rem;
+    padding: 0 10px;
+    text-align: center;
+  }
+
+  .about-content-premium {
+    padding: 50px 10px;
+  }
+
+  .about-content-premium .container {
+    padding: 0;
+  }
+
+  .intro-paragraph {
+    font-size: 0.95rem;
+    text-align: left;
+    line-height: 1.7;
+    padding: 0 5px;
+    margin-bottom: 1rem;
+  }
+
+  .intro-text {
+    padding: 0;
   }
   
   .cursor-glow-about {
@@ -1417,15 +1568,173 @@ body.dark-mode .team-member-card-premium:hover {
   }
   
   .card-premium {
-    padding: 30px 20px;
+    padding: 30px 15px;
+    margin: 0;
+  }
+
+  .card-premium h3 {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .card-premium p {
+    font-size: 0.9rem;
+    text-align: center;
+    line-height: 1.6;
   }
   
   .accordion-header-premium {
-    padding: 20px;
+    padding: 15px 12px;
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .accordion-title {
+    font-size: 0.9rem;
+    text-align: left;
+    line-height: 1.4;
+  }
+
+  .accordion-header-content {
+    gap: 10px;
+  }
+
+  .accordion-number {
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+    flex-shrink: 0;
   }
   
   .accordion-content-premium {
-    padding: 20px !important;
+    padding: 0 12px !important;
+  }
+
+  .accordion-description {
+    font-size: 0.9rem;
+    text-align: left;
+    line-height: 1.6;
+    padding: 0;
+    margin-bottom: 15px;
+  }
+
+  .accordion-list {
+    padding-left: 0;
+    margin: 0;
+  }
+
+  .accordion-list li {
+    font-size: 0.9rem;
+    text-align: left;
+    line-height: 1.5;
+    padding: 0;
+  }
+
+  .mission-statement-premium {
+    padding: 30px 15px;
+    margin: 50px 10px;
+  }
+
+  .mission-title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .mission-quote {
+    font-size: 0.95rem;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0;
+  }
+
+  .mission-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+  }
+
+  .mission-icon-wrapper i {
+    font-size: 2rem;
+  }
+
+  .stats-section-premium {
+    padding: 40px 15px;
+    margin: 50px 10px;
+  }
+
+  .stat-number {
+    font-size: 2.2rem;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  .stat-icon-wrapper {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 15px;
+  }
+
+  .stat-icon-wrapper i {
+    font-size: 1.8rem;
+  }
+
+  .team-grid-premium {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .image-wrapper-about {
+    max-height: 280px;
+    margin: 0 auto;
+  }
+
+  .image-wrapper-about img {
+    height: 280px;
+  }
+
+  .intro-grid-premium {
+    gap: 30px;
+    margin-bottom: 50px;
+    padding: 0;
+  }
+
+  .approach-section-premium {
+    margin: 50px 0;
+    padding: 0;
+  }
+
+  .what-we-do-premium {
+    margin: 50px 0;
+    padding: 0;
+  }
+
+  .section-header-center-about {
+    margin-bottom: 35px;
+    padding: 0 10px;
+  }
+
+  .pill-premium-about {
+    font-size: 0.8rem;
+    padding: 6px 14px;
+  }
+
+  .approach-cards-premium {
+    gap: 20px;
+    padding: 0;
+  }
+
+  .team-member-name {
+    font-size: 1.05rem;
+    text-align: center;
+  }
+
+  .job-title-premium {
+    font-size: 0.8rem;
+    text-align: center;
   }
 }
 
@@ -1440,5 +1749,36 @@ body.dark-mode .team-member-card-premium:hover {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* Mobile Image Centering */
+@media (max-width: 768px) {
+  .image-wrapper-about {
+    margin: 0 auto;
+    max-width: 100%;
+  }
+
+  .image-wrapper-about img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .profile-pic-wrapper {
+    margin: 0 auto;
+  }
+
+  .profile-pic {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .intro-image-premium {
+    display: flex;
+    justify-content: center;
+    align-items: center;
   }
 }
