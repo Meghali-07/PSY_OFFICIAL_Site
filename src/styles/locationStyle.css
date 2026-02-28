@@ -51,7 +51,7 @@
 /* Main Content Section */
 .location-section {
     padding: 60px 20px;
-    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+    background: linear-gradient(180deg, #F5F2ED 0%, #FAF8F5 100%);
 }
 
 .location-container {
@@ -65,7 +65,7 @@
 /* Left Side: Info Panel Styling */
 .info-panel {
     flex: 1;
-    background-color: #ffffff;
+    background-color: #FFFFFF;
     padding: 40px;
     border-radius: 16px;
     box-shadow: 0 10px 40px rgba(243, 156, 18, 0.15);
@@ -112,12 +112,12 @@
     margin-bottom: 25px;
     padding: 15px;
     border-radius: 12px;
-    background: #f8f9fa;
+    background: #FAF8F5;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .info-item:hover {
-    background: #fff;
+    background: #FFFFFF;
     box-shadow: 0 8px 20px rgba(243, 156, 18, 0.15);
     transform: translateX(5px);
 }
